@@ -83,7 +83,6 @@
   <main id="main-content">
     <!-- 1. PROFILE / HERO SECTION -->
     <section id="profile" class="hero-section">
-      <!-- Animasi Node dan Garis Jaringan -->
       <canvas id="network-canvas" aria-hidden="true"></canvas>
       <div class="noc-grid-overlay" aria-hidden="true"></div>
 
@@ -126,7 +125,7 @@
             </div>
             <div class="metric-divider" aria-hidden="true"></div>
             <div class="metric-item">
-              <span class="metric-value">12</span>
+              <span class="metric-value">8</span>
               <span class="metric-label">Proyek &amp; Praktikum</span>
             </div>
             <div class="metric-divider" aria-hidden="true"></div>
@@ -146,7 +145,6 @@
               <span class="frame-title">NODE_ID: AZZAHRA-01</span>
             </div>
             <div class="profile-image-wrapper">
-              <!-- TODO: Pastikan file di folder assets bernama foto.jpg (jika berformat PNG, ubah src menjadi assets/foto.png) -->
               <img
                 src="assets/foto.jpg"
                 alt="Foto profil Azzahra Eka Oktaviana mengenakan seragam Teknik Elektro Polines berwarna merah dan jilbab hitam"
@@ -239,11 +237,6 @@
               <p class="edu-notes">
                 <strong>Fokus Tugas Akhir:</strong> Rancang Bangun Sistem Monitoring Kursi Bus Berbasis <em>Internet of Things</em> dengan Komunikasi Data <em>Real-Time</em>.
               </p>
-              <!-- TODO: Tambahkan nilai IPK terbaru (contoh: IPK: X.XX / 4.00) jika ingin ditampilkan -->
-              <p class="todo-placeholder">
-                <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
-                <span>[Placeholder: IPK Terbaru — silakan isi jika ingin ditampilkan]</span>
-              </p>
             </div>
           </article>
         </div>
@@ -260,14 +253,12 @@
         </div>
 
         <div class="skills-grid">
-          <!-- Kompetensi Teknis dengan Progress Bar -->
           <div class="noc-card reveal">
             <h3 class="skills-group-title">
               <i class="fa-solid fa-network-wired" aria-hidden="true"></i>
               <span>Keahlian Teknis</span>
             </h3>
 
-            <!-- TODO: Sesuaikan angka persentase penguasaan skill (data-progress) sesuai evaluasi mandiri -->
             <div class="skill-bars">
               <div class="skill-bar-item">
                 <div class="skill-bar-header">
@@ -321,7 +312,6 @@
             </div>
           </div>
 
-          <!-- Kompetensi Non-Teknis & Kesiapan HSE -->
           <div class="noc-card reveal">
             <h3 class="skills-group-title">
               <i class="fa-solid fa-people-group" aria-hidden="true"></i>
@@ -361,12 +351,6 @@
                 </div>
               </div>
             </div>
-
-            <!-- TODO: Tambahkan keahlian spesifik HSE (misal: K3 Umum, JSA, HIRADC, ISO 45001) setelah sertifikasi diperoleh -->
-            <p class="todo-placeholder">
-              <i class="fa-solid fa-helmet-safety" aria-hidden="true"></i>
-              <span>[Placeholder: Sertifikasi &amp; Kompetensi Teknis HSE (Ahli K3 Umum / K3 Migas)]</span>
-            </p>
           </div>
         </div>
       </div>
@@ -399,7 +383,6 @@
                   <li>Melaksanakan pemetaan dan analisis jaringan <em>Fiber-to-the-Home</em> (FTTH).</li>
                   <li>Menangani proses instalasi, penyambungan (<em>splicing</em>), serta pemeliharaan jaringan.</li>
                   <li>Berkolaborasi dengan tim untuk menjaga kualitas dan keandalan layanan jaringan telekomunikasi.</li>
-                  <!-- TODO: Lengkapi bagian deskripsi tugas yang terpotong pada file CV PDF asli -->
                 </ul>
               </article>
 
@@ -435,13 +418,12 @@
             </div>
           </div>
 
-          <!-- Kolom Kepanitiaan & Kegiatan (Revisi: 12 data dikelompokkan per tahun 2025 & 2024 dengan filter tahun) -->
+          <!-- Kolom Kepanitiaan & Kegiatan -->
           <div class="exp-group reveal">
             <h3 class="exp-group-heading">
               <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Kepanitiaan &amp; Kegiatan
             </h3>
 
-            <!-- Filter Tahun Kepanitiaan -->
             <div class="committee-filters" role="group" aria-label="Filter tahun kepanitiaan">
               <button type="button" class="filter-btn committee-filter-btn active" data-year="all">Semua (12)</button>
               <button type="button" class="filter-btn committee-filter-btn" data-year="2025">2025 (4)</button>
@@ -482,6 +464,17 @@
                   <p class="timeline-desc">Terlibat sebagai panitia pelaksanaan Diklat dan Serah Terima Jabatan (Sertijab) Himpunan Mahasiswa Elektro.</p>
                 </article>
 
+                <article class="timeline-item noc-card reveal" data-year="2025">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-header">
+                    <h4>Effection 2025</h4>
+                    <span class="period-badge">2025</span>
+                  </div>
+                  <p class="timeline-role">Committee Member — HME Polines</p>
+                  <p class="timeline-desc">Terlibat sebagai panitia pelaksanaan Effection 2025.</p>
+                </article>
+              </div>
+            </div>
 
             <!-- Kelompok Tahun 2024 -->
             <div class="committee-year-group" data-year-group="2024">
@@ -573,7 +566,7 @@
       </div>
     </section>
 
-    <!-- 6. PROJECTS SECTION (REVISI: 8 PROYEK DENGAN FILTER KATEGORI & CHIP PER TOOL, TANPA BARIS HASIL) -->
+    <!-- 6. PROJECTS SECTION -->
     <section id="projects" class="section">
       <div class="container">
         <div class="section-header reveal">
@@ -582,7 +575,6 @@
           <p class="section-subtitle">Rekam jejak proyek jaringan fiber optik, antena, jaringan komputer, web, dan IoT.</p>
         </div>
 
-        <!-- Filter Kategori Proyek -->
         <div class="project-filters reveal" role="group" aria-label="Filter kategori proyek">
           <button type="button" class="filter-btn project-filter-btn active" data-filter="all">Semua (8)</button>
           <button type="button" class="filter-btn project-filter-btn" data-filter="Jaringan Fiber Optik">Jaringan Fiber Optik</button>
@@ -594,7 +586,6 @@
         </div>
 
         <div class="projects-grid" id="projects-grid">
-          <!-- Proyek 1 -->
           <article class="project-card noc-card reveal" data-category="Jaringan Fiber Optik">
             <div class="project-top">
               <span class="project-category">Jaringan Fiber Optik</span>
@@ -611,7 +602,6 @@
             </div>
           </article>
 
-          <!-- Proyek 2 -->
           <article class="project-card noc-card reveal" data-category="Antena dan Propagasi">
             <div class="project-top">
               <span class="project-category">Antena dan Propagasi</span>
@@ -625,7 +615,6 @@
             </div>
           </article>
 
-          <!-- Proyek 3 -->
           <article class="project-card noc-card reveal" data-category="Jaringan Komputer">
             <div class="project-top">
               <span class="project-category">Jaringan Komputer</span>
@@ -639,7 +628,6 @@
             </div>
           </article>
 
-          <!-- Proyek 4 -->
           <article class="project-card noc-card reveal" data-category="Web Development">
             <div class="project-top">
               <span class="project-category">Web Development</span>
@@ -659,7 +647,6 @@
             </div>
           </article>
 
-          <!-- Proyek 5 -->
           <article class="project-card noc-card reveal" data-category="IoT dan Embedded System">
             <div class="project-top">
               <span class="project-category">IoT dan Embedded System</span>
@@ -678,7 +665,6 @@
             </div>
           </article>
 
-          <!-- Proyek 6 -->
           <article class="project-card noc-card reveal" data-category="IoT dan Embedded System">
             <div class="project-top">
               <span class="project-category">IoT dan Embedded System</span>
@@ -696,7 +682,6 @@
             </div>
           </article>
 
-          <!-- Proyek 7 -->
           <article class="project-card noc-card reveal" data-category="Sistem Digital dan Mikrokontroler">
             <div class="project-top">
               <span class="project-category">Sistem Digital dan Mikrokontroler</span>
@@ -710,7 +695,6 @@
             </div>
           </article>
 
-          <!-- Proyek 8 -->
           <article class="project-card noc-card reveal" data-category="Sistem Digital dan Mikrokontroler">
             <div class="project-top">
               <span class="project-category">Sistem Digital dan Mikrokontroler</span>
