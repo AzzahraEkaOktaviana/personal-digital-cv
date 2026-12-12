@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Azzahra Eka Oktaviana | Telecommunication Engineering &amp; HSE Aspiring Portfolio</title>
+  <meta name="description" content="Personal Digital CV Azzahra Eka Oktaviana — Mahasiswi Sarjana Terapan Teknik Telekomunikasi Politeknik Negeri Semarang dengan spesialisasi jaringan komputer, fiber optik (FTTH/FTTR), IoT, dan tujuan karier HSE di Pertamina / ExxonMobil." />
+  <meta name="keywords" content="Azzahra Eka Oktaviana, Telecommunication Engineering, HSE, Fiber Optik, FTTH, CCNA, Politeknik Negeri Semarang, Digital CV" />
+  <meta name="author" content="Azzahra Eka Oktaviana" />
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Azzahra Eka Oktaviana | Digital CV — Telecommunication &amp; HSE" />
+  <meta property="og:description" content="Portofolio digital dan CV profesional Azzahra Eka Oktaviana: Jaringan Telekomunikasi, Fiber Optik FTTH, IoT, dan rencana karier HSE di Pertamina / ExxonMobil." />
+  <meta property="og:image" content="assets/foto.jpg" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 Free CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip Link untuk Aksesibilitas Navigasi Keyboard -->
+  <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#profile" class="nav-brand" aria-label="Beranda Azzahra Eka Oktaviana">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="brand-code">NOC</span>
+        <span class="brand-divider">//</span>
+        <span class="brand-name">AZZAHRA.EKA</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="#profile" class="nav-link active">Profile</a></li>
+          <li><a href="#about" class="nav-link">About Me</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#certificates" class="nav-link">Certificates</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Ganti tema tampilan terang atau gelap"
+          title="Ganti Day / Night NOC Mode"
+        >
+          <i class="fa-solid fa-moon" id="theme-icon" aria-hidden="true"></i>
+          <span class="theme-label" id="theme-label">Night NOC</span>
+        </button>
+
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburger"
+          aria-label="Buka atau tutup menu navigasi"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. PROFILE / HERO SECTION -->
+    <section id="profile" class="hero-section">
+      <!-- Animasi Node dan Garis Jaringan -->
+      <canvas id="network-canvas" aria-hidden="true"></canvas>
+      <div class="noc-grid-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <div class="telemetry-badge">
+            <span class="pulse-ring" aria-hidden="true"></span>
+            <span>SYS.STATUS: ONLINE // POLINES TELECOMMUNICATION ENGINEERING</span>
+          </div>
+
+          <h1 class="hero-title">
+            AZZAHRA EKA <span class="neon-accent">OKTAVIANA</span>
+          </h1>
+
+          <div class="typing-wrapper" aria-live="polite">
+            <span class="terminal-prompt">&gt;_</span>
+            <span id="typing-text" class="typing-text"></span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-description">
+            Mahasiswi Sarjana Terapan Teknik Telekomunikasi Politeknik Negeri Semarang dengan pengalaman praktis di bidang jaringan dan telekomunikasi melalui Praktik Kerja Industri (Prakerin) di PT Telkom Akses. Memiliki pemahaman yang kuat mengenai jaringan komputer, fiber optik, sistem komunikasi seluler, serta konfigurasi <em>routing</em>, <em>switching</em>, keamanan jaringan (<em>security</em>), dan otomatisasi jaringan berbasis sertifikasi Cisco CCNA.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              <span>Hubungi Saya</span>
+            </a>
+            <a href="#projects" class="btn btn-outline">
+              <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
+              <span>Lihat Proyek</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value">6x</span>
+              <span class="metric-label">Sertifikasi &amp; Pelatihan</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">12</span>
+              <span class="metric-label">Proyek &amp; Praktikum</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">FTTH</span>
+              <span class="metric-label">Prakerin Telkom Akses</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="noc-profile-frame">
+            <div class="frame-header">
+              <div class="frame-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="frame-title">NODE_ID: AZZAHRA-01</span>
+            </div>
+            <div class="profile-image-wrapper">
+              <!-- TODO: Pastikan file di folder assets bernama foto.jpg (jika berformat PNG, ubah src menjadi assets/foto.png) -->
+              <img
+                src="assets/foto.jpg"
+                alt="Foto profil Azzahra Eka Oktaviana mengenakan seragam Teknik Elektro Polines berwarna merah dan jilbab hitam"
+                class="profile-photo"
+                width="360"
+                height="360"
+              />
+            </div>
+            <div class="frame-footer">
+              <span class="signal-pill">
+                <i class="fa-solid fa-tower-broadcast" aria-hidden="true"></i> Telecommunication Engineering
+              </span>
+              <span class="signal-pill">
+                <i class="fa-solid fa-shield-halved" aria-hidden="true"></i> HSE Candidate
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 // DIAGNOSTIC_PROFILE</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">Minat profesional, karakter personal, dan arah tujuan karier.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="noc-card reveal">
+            <div class="card-icon">
+              <i class="fa-solid fa-compass" aria-hidden="true"></i>
+            </div>
+            <h3 class="card-title">Minat Profesional</h3>
+            <p class="card-text">
+              Memiliki ketertarikan mendalam pada bidang jaringan komputer dan telekomunikasi (<em>routing</em>, <em>switching</em>, keamanan jaringan, otomatisasi jaringan, sistem komunikasi seluler), infrastruktur fiber optik (FTTH &amp; FTTR), sistem tertanam dan <em>Internet of Things</em> (IoT), perancangan antena, serta komunikasi publik dan manajemen kegiatan organisasi.
+            </p>
+          </article>
+
+          <article class="noc-card reveal">
+            <div class="card-icon">
+              <i class="fa-solid fa-user-check" aria-hidden="true"></i>
+            </div>
+            <h3 class="card-title">Karakter Individu</h3>
+            <p class="card-text">
+              Ekstrovert, mudah bergaul, komunikatif, adaptif terhadap lingkungan kerja baru, kolaboratif dalam bekerja sama dengan tim lintas fungsi, serta terorganisasi dan bertanggung jawab dalam menjalankan tugas lapangan maupun administrasi.
+            </p>
+          </article>
+
+          <article class="noc-card highlight-card reveal">
+            <div class="card-icon">
+              <i class="fa-solid fa-bullseye" aria-hidden="true"></i>
+            </div>
+            <h3 class="card-title">Tujuan Karier</h3>
+            <p class="card-text">
+              Berkarier sebagai profesional di bidang <strong>Health, Safety, and Environment (HSE)</strong> serta rekayasa telekomunikasi di perusahaan energi berskala nasional maupun multinasional, khususnya <strong>Pertamina</strong> atau <strong>ExxonMobil</strong>.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION SECTION -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 // ACADEMIC_NODE</span>
+          <h2 class="section-title">Education</h2>
+          <p class="section-subtitle">Latar belakang pendidikan tinggi di bidang Teknik Telekomunikasi.</p>
+        </div>
+
+        <div class="education-wrapper reveal">
+          <article class="noc-card education-card">
+            <div class="edu-badge">
+              <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+            </div>
+            <div class="edu-content">
+              <div class="edu-top">
+                <div>
+                  <h3 class="edu-institution">Politeknik Negeri Semarang</h3>
+                  <p class="edu-degree">Sarjana Terapan Teknik Telekomunikasi (Manajemen Jaringan Telekomunikasi)</p>
+                </div>
+                <span class="period-badge">2023 – Sekarang</span>
+              </div>
+              <p class="edu-notes">
+                Fokus pembelajaran pada jaringan komputer, sistem fiber optik (FTTH &amp; FTTR), komunikasi seluler, sistem tertanam/IoT, serta perancangan perangkat telekomunikasi.
+              </p>
+              <p class="edu-notes">
+                <strong>Fokus Tugas Akhir:</strong> Rancang Bangun Sistem Monitoring Kursi Bus Berbasis <em>Internet of Things</em> dengan Komunikasi Data <em>Real-Time</em>.
+              </p>
+              <!-- TODO: Tambahkan nilai IPK terbaru (contoh: IPK: X.XX / 4.00) jika ingin ditampilkan -->
+              <p class="todo-placeholder">
+                <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+                <span>[Placeholder: IPK Terbaru — silakan isi jika ingin ditampilkan]</span>
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SKILLS SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 // TELEMETRY_CAPABILITIES</span>
+          <h2 class="section-title">Skills</h2>
+          <p class="section-subtitle">Kompetensi teknis jaringan &amp; pemrograman serta kemampuan non-teknis.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Kompetensi Teknis dengan Progress Bar -->
+          <div class="noc-card reveal">
+            <h3 class="skills-group-title">
+              <i class="fa-solid fa-network-wired" aria-hidden="true"></i>
+              <span>Keahlian Teknis</span>
+            </h3>
+
+            <!-- TODO: Sesuaikan angka persentase penguasaan skill (data-progress) sesuai evaluasi mandiri -->
+            <div class="skill-bars">
+              <div class="skill-bar-item">
+                <div class="skill-bar-header">
+                  <span>Jaringan Fiber Optik (FTTH &amp; FTTR)</span>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Jaringan Fiber Optik FTTH dan FTTR 90 persen">
+                  <div class="progress-fill" data-progress="90"></div>
+                </div>
+              </div>
+
+              <div class="skill-bar-item">
+                <div class="skill-bar-header">
+                  <span>Jaringan Komputer &amp; Routing (Cisco CCNA)</span>
+                  <span class="skill-percent">88%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Jaringan Komputer dan Routing 88 persen">
+                  <div class="progress-fill" data-progress="88"></div>
+                </div>
+              </div>
+
+              <div class="skill-bar-item">
+                <div class="skill-bar-header">
+                  <span>Troubleshooting &amp; Analisis Jaringan</span>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Troubleshooting dan Analisis Jaringan 85 persen">
+                  <div class="progress-fill" data-progress="85"></div>
+                </div>
+              </div>
+
+              <div class="skill-bar-item">
+                <div class="skill-bar-header">
+                  <span>Pemrograman C++ (Mikrokontroler &amp; IoT)</span>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Pemrograman C++ 80 persen">
+                  <div class="progress-fill" data-progress="80"></div>
+                </div>
+              </div>
+
+              <div class="skill-bar-item">
+                <div class="skill-bar-header">
+                  <span>Bahasa Inggris (Komunikasi &amp; Dokumentasi Teknis)</span>
+                  <span class="skill-percent">82%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Bahasa Inggris 82 persen">
+                  <div class="progress-fill" data-progress="82"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kompetensi Non-Teknis & Kesiapan HSE -->
+          <div class="noc-card reveal">
+            <h3 class="skills-group-title">
+              <i class="fa-solid fa-people-group" aria-hidden="true"></i>
+              <span>Keahlian Non-Teknis &amp; Operasional</span>
+            </h3>
+
+            <div class="soft-skills-list">
+              <div class="soft-skill-item">
+                <div class="soft-skill-icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
+                <div>
+                  <h4>Kerja Sama Tim &amp; Adaptabilitas</h4>
+                  <p>Terbiasa berkolaborasi dalam tim teknis lapangan maupun kepanitiaan lintas divisi.</p>
+                </div>
+              </div>
+
+              <div class="soft-skill-item">
+                <div class="soft-skill-icon"><i class="fa-solid fa-microphone-lines" aria-hidden="true"></i></div>
+                <div>
+                  <h4>Komunikasi Publik &amp; Moderasi Acara</h4>
+                  <p>Berpengalaman menjadi moderator kegiatan pelatihan mahasiswa dan narahubung eksternal.</p>
+                </div>
+              </div>
+
+              <div class="soft-skill-item">
+                <div class="soft-skill-icon"><i class="fa-solid fa-camera-retro" aria-hidden="true"></i></div>
+                <div>
+                  <h4>Manajemen Media Sosial, Publikasi &amp; Dokumentasi</h4>
+                  <p>Mengelola alur informasi, publikasi acara, serta dokumentasi kegiatan organisasi.</p>
+                </div>
+              </div>
+
+              <div class="soft-skill-item">
+                <div class="soft-skill-icon"><i class="fa-solid fa-file-invoice-dollar" aria-hidden="true"></i></div>
+                <div>
+                  <h4>Koordinasi Acara &amp; Administrasi Keuangan</h4>
+                  <p>Mengatur koordinasi kegiatan eksternal dan pencatatan keuangan organisasi mahasiswa.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- TODO: Tambahkan keahlian spesifik HSE (misal: K3 Umum, JSA, HIRADC, ISO 45001) setelah sertifikasi diperoleh -->
+            <p class="todo-placeholder">
+              <i class="fa-solid fa-helmet-safety" aria-hidden="true"></i>
+              <span>[Placeholder: Sertifikasi &amp; Kompetensi Teknis HSE (Ahli K3 Umum / K3 Migas)]</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EXPERIENCE SECTION -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 // FIELD_AND_LEADERSHIP_LOGS</span>
+          <h2 class="section-title">Experience</h2>
+          <p class="section-subtitle">Pengalaman praktik kerja industri, organisasi, dan kepanitiaan.</p>
+        </div>
+
+        <div class="experience-columns">
+          <!-- Kolom Magang & Organisasi -->
+          <div class="exp-group reveal">
+            <h3 class="exp-group-heading">
+              <i class="fa-solid fa-briefcase" aria-hidden="true"></i> Magang &amp; Organisasi
+            </h3>
+            <div class="timeline">
+              <article class="timeline-item noc-card">
+                <span class="timeline-dot active-dot" aria-hidden="true"></span>
+                <div class="timeline-header">
+                  <h4>PT Telkom Akses — Survey Design &amp; Inventory</h4>
+                  <span class="period-badge">Februari 2026 – Juli 2026</span>
+                </div>
+                <p class="timeline-role">Praktik Kerja Industri (Prakerin)</p>
+                <ul class="timeline-list">
+                  <li>Melaksanakan pemetaan dan analisis jaringan <em>Fiber-to-the-Home</em> (FTTH).</li>
+                  <li>Menangani proses instalasi, penyambungan (<em>splicing</em>), serta pemeliharaan jaringan.</li>
+                  <li>Berkolaborasi dengan tim untuk menjaga kualitas dan keandalan layanan jaringan telekomunikasi.</li>
+                  <!-- TODO: Lengkapi bagian deskripsi tugas yang terpotong pada file CV PDF asli -->
+                </ul>
+              </article>
+
+              <article class="timeline-item noc-card">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-header">
+                  <h4>Himpunan Mahasiswa Elektro Polines</h4>
+                  <span class="period-badge">Mei 2024 – Mei 2025</span>
+                </div>
+                <p class="timeline-role">Anggota Bidang KOMINFO</p>
+                <p class="timeline-desc">Berperan dalam pengelolaan informasi dan komunikasi himpunan mahasiswa.</p>
+              </article>
+
+              <article class="timeline-item noc-card">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-header">
+                  <h4>Himpunan Mahasiswa Elektro Polines</h4>
+                  <span class="period-badge">Mei 2024 – Mei 2025</span>
+                </div>
+                <p class="timeline-role">Anggota Bidang Pengabdian Masyarakat</p>
+                <p class="timeline-desc">Terlibat dalam program sosial dan pengabdian masyarakat lingkungan kampus.</p>
+              </article>
+
+              <article class="timeline-item noc-card">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-header">
+                  <h4>Organisasi Daerah Polines Blora</h4>
+                  <span class="period-badge">Oktober 2023 – November 2024</span>
+                </div>
+                <p class="timeline-role">Bendahara II</p>
+                <p class="timeline-desc">Bertanggung jawab atas pencatatan administrasi dan pengelolaan keuangan organisasi daerah.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Kolom Kepanitiaan & Kegiatan (Revisi: 12 data dikelompokkan per tahun 2025 & 2024 dengan filter tahun) -->
+          <div class="exp-group reveal">
+            <h3 class="exp-group-heading">
+              <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Kepanitiaan &amp; Kegiatan
+            </h3>
+
+            <!-- Filter Tahun Kepanitiaan -->
+            <div class="committee-filters" role="group" aria-label="Filter tahun kepanitiaan">
+              <button type="button" class="filter-btn committee-filter-btn active" data-year="all">Semua (12)</button>
+              <button type="button" class="filter-btn committee-filter-btn" data-year="2025">2025 (4)</button>
+              <button type="button" class="filter-btn committee-filter-btn" data-year="2024">2024 (8)</button>
+            </div>
+
+            <!-- Kelompok Tahun 2025 -->
+            <div class="committee-year-group" data-year-group="2025">
+              <h4 class="committee-year-heading">2025</h4>
+              <div class="timeline">
+                <article class="timeline-item noc-card reveal" data-year="2025">
+                  <span class="timeline-dot active-dot" aria-hidden="true"></span>
+                  <div class="timeline-header">
+                    <h4>Program Kunjungan Eksternal HME POLINES &amp; HMVE UNY</h4>
+                    <span class="period-badge">Mei 2025</span>
+                  </div>
+                  <p class="timeline-role">Event Coordinator — HME Polines</p>
+                  <p class="timeline-desc">Mengoordinasikan jalannya program kunjungan eksternal antarhimpunan mahasiswa.</p>
+                </article>
+
+                <article class="timeline-item noc-card reveal" data-year="2025">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-header">
+                    <h4>Electro Fight for Transformation 2025</h4>
+                    <span class="period-badge">April 2025</span>
+                  </div>
+                  <p class="timeline-role">Coordinator of Publication, Decoration, and Documentation (PDD) — Polines</p>
+                  <p class="timeline-desc">Mengoordinasikan publikasi media sosial, dekorasi acara, dan dokumentasi kegiatan. Mendapat Sertifikat Apresiasi sebagai Koordinator PDD.</p>
+                </article>
+
+                <article class="timeline-item noc-card reveal" data-year="2025">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-header">
+                    <h4>Diklat dan Sertijab Himpunan Mahasiswa Elektro 2025</h4>
+                    <span class="period-badge">2025</span>
+                  </div>
+                  <p class="timeline-role">Committee Member — HME Polines</p>
+                  <p class="timeline-desc">Terlibat sebagai panitia pelaksanaan Diklat dan Serah Terima Jabatan (Sertijab) Himpunan Mahasiswa Elektro.</p>
+                </article>
+
+
+            <!-- Kelompok Tahun 2024 -->
+            <div class="committee-year-group" data-year-group="2024">
+              <h4 class="committee-year-heading">2024</h4>
+              <div class="timeline">
+                <article class="timeline-item noc-card reveal" data-year="2024">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-header">
+                    <h4>Elektro Expo 2024</h4>
+                    <span class="period-badge">September 2024</span>
+                  </div>
+                  <p class="timeline-role">Volunteer — HME Polines</p>
+                  <p class="timeline-desc">Berpartisipasi sebagai volunteer pada Elektro Expo 2024, acara untuk mahasiswa Teknik Elektro Politeknik Negeri Semarang pada 3 September 2024.</p>
+                </article>
+
+                <article class="timeline-item noc-card reveal" data-year="2024">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-header">
+                    <h4>Latihan Manajemen Organisasi Mahasiswa Teknik Elektro (LMOM) 2024</h4>
+                    <span class="period-badge">2024</span>
+                  </div>
+                  <p class="timeline-role">Event Moderator — HME Polines</p>
+                  <p class="timeline-desc">Bertugas sebagai moderator pada pelatihan manajemen organisasi mahasiswa Teknik Elektro.</p>
+                </article>
+
+                <article class="timeline-item noc-card reveal" data-year="2024">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-header">
+                    <h4>Program Kunjungan Eksternal HME POLINES &amp; HIMPROTE UNNES</h4>
+                    <span class="period-badge">Mei 2024</span>
+                  </div>
+                  <p class="timeline-role">Event Staff — HME Polines</p>
+                  <p class="timeline-desc">Bertugas sebagai event staff pada program kunjungan eksternal antara HME Polines dan HIMPROTE UNNES.</p>
+                </article>
+
+                <article class="timeline-item noc-card reveal" data-year="2024">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-header">
+                    <h4>FKBSE 2024</h4>
+                    <span class="period-badge">2024</span>
+                  </div>
+                  <p class="timeline-role">Event Coordinator — HME Polines</p>
+                  <p class="timeline-desc">Bertugas sebagai koordinator acara pada kepanitiaan FKBSE 2024.</p>
+                </article>
+
+                <article class="timeline-item noc-card reveal" data-year="2024">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-header">
+                    <h4>Electro Cup 2024</h4>
+                    <span class="period-badge">2024</span>
+                  </div>
+                  <p class="timeline-role">Committee Member — HME Polines</p>
+                  <p class="timeline-desc">Terlibat sebagai panitia pelaksanaan Electro Cup 2024.</p>
+                </article>
+
+                <article class="timeline-item noc-card reveal" data-year="2024">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-header">
+                    <h4>Temu Akademik Teknik Elektro 2024</h4>
+                    <span class="period-badge">2024</span>
+                  </div>
+                  <p class="timeline-role">Committee Member — HME Polines</p>
+                  <p class="timeline-desc">Terlibat sebagai panitia pelaksanaan Temu Akademik Teknik Elektro.</p>
+                </article>
+
+                <article class="timeline-item noc-card reveal" data-year="2024">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-header">
+                    <h4>Warna Jurusan Elektro 2024</h4>
+                    <span class="period-badge">2024</span>
+                  </div>
+                  <p class="timeline-role">Committee Member — HME Polines</p>
+                  <p class="timeline-desc">Terlibat sebagai panitia pelaksanaan Warna Jurusan Elektro.</p>
+                </article>
+
+                <article class="timeline-item noc-card reveal" data-year="2024">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-header">
+                    <h4>Wisuda Jurusan Elektro 2024</h4>
+                    <span class="period-badge">2024</span>
+                  </div>
+                  <p class="timeline-role">Committee Member — HME Polines</p>
+                  <p class="timeline-desc">Terlibat sebagai panitia pelaksanaan wisuda Jurusan Elektro.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PROJECTS SECTION (REVISI: 8 PROYEK DENGAN FILTER KATEGORI & CHIP PER TOOL, TANPA BARIS HASIL) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 // ENGINEERING_DEPLOYMENTS</span>
+          <h2 class="section-title">Projects &amp; Praktikum</h2>
+          <p class="section-subtitle">Rekam jejak proyek jaringan fiber optik, antena, jaringan komputer, web, dan IoT.</p>
+        </div>
+
+        <!-- Filter Kategori Proyek -->
+        <div class="project-filters reveal" role="group" aria-label="Filter kategori proyek">
+          <button type="button" class="filter-btn project-filter-btn active" data-filter="all">Semua (8)</button>
+          <button type="button" class="filter-btn project-filter-btn" data-filter="Jaringan Fiber Optik">Jaringan Fiber Optik</button>
+          <button type="button" class="filter-btn project-filter-btn" data-filter="Antena dan Propagasi">Antena dan Propagasi</button>
+          <button type="button" class="filter-btn project-filter-btn" data-filter="Jaringan Komputer">Jaringan Komputer</button>
+          <button type="button" class="filter-btn project-filter-btn" data-filter="Web Development">Web Development</button>
+          <button type="button" class="filter-btn project-filter-btn" data-filter="IoT dan Embedded System">IoT dan Embedded System</button>
+          <button type="button" class="filter-btn project-filter-btn" data-filter="Sistem Digital dan Mikrokontroler">Sistem Digital dan Mikrokontroler</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Proyek 1 -->
+          <article class="project-card noc-card reveal" data-category="Jaringan Fiber Optik">
+            <div class="project-top">
+              <span class="project-category">Jaringan Fiber Optik</span>
+            </div>
+            <h3 class="project-title">Perencanaan dan Pemetaan Jaringan FTTH di Sendangmulyo, Semarang</h3>
+            <p class="project-desc">
+              Merancang dan memetakan jaringan fiber optic FTTH di wilayah Sendangmulyo, Semarang. Google Earth dipakai untuk survei awal area dan rute, QGIS untuk pemetaan area layanan dan titik ODC/ODP, AutoCAD untuk gambar desain jaringan, dan Microsoft Excel untuk perhitungan dan rekapitulasi data.
+            </p>
+            <div class="project-meta">
+              <span class="tool-chip">QGIS</span>
+              <span class="tool-chip">AutoCAD</span>
+              <span class="tool-chip">Google Earth</span>
+              <span class="tool-chip">Microsoft Excel</span>
+            </div>
+          </article>
+
+          <!-- Proyek 2 -->
+          <article class="project-card noc-card reveal" data-category="Antena dan Propagasi">
+            <div class="project-top">
+              <span class="project-category">Antena dan Propagasi</span>
+            </div>
+            <h3 class="project-title">Perancangan Antena Array 2x4</h3>
+            <p class="project-desc">
+              Merancang antena array 2x4 elemen dan menganalisis kinerjanya melalui simulasi menggunakan CST Studio Suite.
+            </p>
+            <div class="project-meta">
+              <span class="tool-chip">CST Studio Suite</span>
+            </div>
+          </article>
+
+          <!-- Proyek 3 -->
+          <article class="project-card noc-card reveal" data-category="Jaringan Komputer">
+            <div class="project-top">
+              <span class="project-category">Jaringan Komputer</span>
+            </div>
+            <h3 class="project-title">Perancangan Jaringan 2 Gedung di Politeknik Negeri Semarang</h3>
+            <p class="project-desc">
+              Merancang topologi dan konfigurasi jaringan yang menghubungkan dua gedung di Politeknik Negeri Semarang menggunakan Cisco Packet Tracer.
+            </p>
+            <div class="project-meta">
+              <span class="tool-chip">Cisco Packet Tracer</span>
+            </div>
+          </article>
+
+          <!-- Proyek 4 -->
+          <article class="project-card noc-card reveal" data-category="Web Development">
+            <div class="project-top">
+              <span class="project-category">Web Development</span>
+            </div>
+            <h3 class="project-title">Perancangan Website Pemantauan Air PDAM</h3>
+            <p class="project-desc">
+              Membuat website untuk memantau data air PDAM menggunakan HTML, CSS, dan JavaScript untuk tampilan dan interaksi, PHP dan MySQL untuk pengelolaan data, serta Chart.js untuk visualisasi grafik.
+            </p>
+            <div class="project-meta">
+              <span class="tool-chip">VS Code</span>
+              <span class="tool-chip">HTML</span>
+              <span class="tool-chip">CSS</span>
+              <span class="tool-chip">JavaScript</span>
+              <span class="tool-chip">PHP</span>
+              <span class="tool-chip">MySQL</span>
+              <span class="tool-chip">Chart.js</span>
+            </div>
+          </article>
+
+          <!-- Proyek 5 -->
+          <article class="project-card noc-card reveal" data-category="IoT dan Embedded System">
+            <div class="project-top">
+              <span class="project-category">IoT dan Embedded System</span>
+            </div>
+            <h3 class="project-title">Sistem Presensi Otomatis Berbasis IoT dengan ID Card dan Kamera Pemantau</h3>
+            <p class="project-desc">
+              Membuat sistem presensi otomatis yang membaca ID Card menggunakan RFID RC522 dan dilengkapi ESP32-CAM sebagai kamera pemantau. Data kehadiran dicatat melalui Google Sheets/Firebase dan notifikasi dikirim lewat Telegram.
+            </p>
+            <div class="project-meta">
+              <span class="tool-chip">Arduino IDE</span>
+              <span class="tool-chip">RFID RC522</span>
+              <span class="tool-chip">ESP32-CAM</span>
+              <span class="tool-chip">Google Sheets</span>
+              <span class="tool-chip">Firebase</span>
+              <span class="tool-chip">Telegram</span>
+            </div>
+          </article>
+
+          <!-- Proyek 6 -->
+          <article class="project-card noc-card reveal" data-category="IoT dan Embedded System">
+            <div class="project-top">
+              <span class="project-category">IoT dan Embedded System</span>
+            </div>
+            <h3 class="project-title">Smart Trash System</h3>
+            <p class="project-desc">
+              Membuat sistem tempat sampah pintar berbasis mikrokontroler. Sensor ultrasonik HC-SR04 dan sensor IR mendeteksi objek atau kapasitas sampah, servo menggerakkan tutup secara otomatis, dan ESP8266/ESP32 untuk konektivitas.
+            </p>
+            <div class="project-meta">
+              <span class="tool-chip">Arduino IDE</span>
+              <span class="tool-chip">sensor ultrasonik HC-SR04</span>
+              <span class="tool-chip">servo</span>
+              <span class="tool-chip">sensor IR</span>
+              <span class="tool-chip">ESP8266/ESP32</span>
+            </div>
+          </article>
+
+          <!-- Proyek 7 -->
+          <article class="project-card noc-card reveal" data-category="Sistem Digital dan Mikrokontroler">
+            <div class="project-top">
+              <span class="project-category">Sistem Digital dan Mikrokontroler</span>
+            </div>
+            <h3 class="project-title">Simulasi Lampu Lalu Lintas 3 Persimpangan</h3>
+            <p class="project-desc">
+              Membuat simulasi pengaturan lampu lalu lintas untuk tiga persimpangan dengan urutan nyala yang saling terkoordinasi, diprogram menggunakan Arduino IDE.
+            </p>
+            <div class="project-meta">
+              <span class="tool-chip">Arduino IDE</span>
+            </div>
+          </article>
+
+          <!-- Proyek 8 -->
+          <article class="project-card noc-card reveal" data-category="Sistem Digital dan Mikrokontroler">
+            <div class="project-top">
+              <span class="project-category">Sistem Digital dan Mikrokontroler</span>
+            </div>
+            <h3 class="project-title">Sistem Penampil Seven Segment</h3>
+            <p class="project-desc">
+              Membuat sistem penampil angka menggunakan seven segment display yang diprogram dengan Arduino IDE.
+            </p>
+            <div class="project-meta">
+              <span class="tool-chip">Arduino IDE</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CERTIFICATES SECTION -->
+    <section id="certificates" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">06 // VERIFIED_CREDENTIALS</span>
+          <h2 class="section-title">Certificates &amp; Training</h2>
+          <p class="section-subtitle">Sertifikasi jaringan Cisco CCNA, sistem operasi, dan pelatihan organisasi.</p>
+        </div>
+
+        <div class="certificates-grid">
+          <article class="cert-card noc-card reveal">
+            <div class="cert-badge">
+              <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+              <span>2026</span>
+            </div>
+            <h3 class="cert-title">CCNA: Enterprise Networking, Security, and Automation</h3>
+            <p class="cert-issuer">Cisco Networking Academy</p>
+          </article>
+
+          <article class="cert-card noc-card reveal">
+            <div class="cert-badge">
+              <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+              <span>2025</span>
+            </div>
+            <h3 class="cert-title">CCNA: Switching, Routing, and Wireless Essentials</h3>
+            <p class="cert-issuer">Cisco Networking Academy</p>
+          </article>
+
+          <article class="cert-card noc-card reveal">
+            <div class="cert-badge">
+              <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+              <span>2025</span>
+            </div>
+            <h3 class="cert-title">CCNA: Introduction to Networks</h3>
+            <p class="cert-issuer">Cisco Networking Academy</p>
+          </article>
+
+          <article class="cert-card noc-card reveal">
+            <div class="cert-badge">
+              <i class="fa-brands fa-linux" aria-hidden="true"></i>
+              <span>2025</span>
+            </div>
+            <h3 class="cert-title">Linux Unhatched</h3>
+            <p class="cert-issuer">Cisco Networking Academy</p>
+          </article>
+
+          <article class="cert-card noc-card reveal">
+            <div class="cert-badge">
+              <i class="fa-solid fa-award" aria-hidden="true"></i>
+              <span>2025</span>
+            </div>
+            <h3 class="cert-title">Certificate of Appreciation – Coordinator of PDD</h3>
+            <p class="cert-issuer">Electro Fight for Transformation 2025</p>
+          </article>
+
+          <article class="cert-card noc-card reveal">
+            <div class="cert-badge">
+              <i class="fa-solid fa-desktop" aria-hidden="true"></i>
+              <span>2024</span>
+            </div>
+            <h3 class="cert-title">Operating System Basics</h3>
+            <p class="cert-issuer">Cisco Networking Academy</p>
+          </article>
+
+          <article class="cert-card noc-card reveal">
+            <div class="cert-badge">
+              <i class="fa-solid fa-users-gear" aria-hidden="true"></i>
+              <span>2023</span>
+            </div>
+            <h3 class="cert-title">Pelatihan Manajemen Organisasi Mahasiswa</h3>
+            <p class="cert-issuer">Himpunan Mahasiswa Elektro</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">07 // ESTABLISH_CONNECTION</span>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">Terbuka untuk peluang karier Telecommunication Engineering, Network Operations, maupun HSE.</p>
+        </div>
+
+        <div class="contact-wrapper">
+          <div class="contact-info noc-card reveal">
+            <h3>Saluran Komunikasi Profesional</h3>
+            <p>
+              Silakan hubungi saya melalui email atau jejaring profesional berikut untuk diskusi peluang kerja, magang lanjutan, maupun kolaborasi proyek.
+            </p>
+
+            <div class="contact-links">
+              <a href="mailto:raraazahra.102@gmail.com" class="contact-link-item">
+                <div class="contact-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+                <div>
+                  <span class="contact-label">Email Profesional</span>
+                  <span class="contact-value">raraazahra.102@gmail.com</span>
+                </div>
+              </a>
+
+              <a href="https://www.linkedin.com/in/azzahraekao" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <div class="contact-icon"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></div>
+                <div>
+                  <span class="contact-label">LinkedIn</span>
+                  <span class="contact-value">linkedin.com/in/azzahraekao</span>
+                </div>
+              </a>
+
+              <a href="https://github.com/AzzahraEkaOktaviana" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <div class="contact-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></div>
+                <div>
+                  <span class="contact-label">GitHub</span>
+                  <span class="contact-value">github.com/AzzahraEkaOktaviana</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form noc-card reveal" id="mailto-form">
+            <h3>Kirim Pesan Langsung (via Email App)</h3>
+            <div class="form-group">
+              <label for="sender-name">Nama / Perusahaan</label>
+              <input type="text" id="sender-name" name="sender-name" placeholder="Contoh: HRD PT Pertamina / ExxonMobil" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email-subject">Subjek Pesan</label>
+              <input type="text" id="email-subject" name="email-subject" placeholder="Contoh: Peluang Karier Telecommunication Engineering / HSE" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email-message">Isi Pesan</label>
+              <textarea id="email-message" name="email-message" rows="4" placeholder="Tuliskan pesan singkat Anda di sini..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              <span>Buka Aplikasi Email &amp; Kirim</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>&copy; <span id="current-year">2026</span> <strong>Azzahra Eka Oktaviana</strong>. All rights reserved.</p>
+      <p class="footer-status">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>NOC Digital CV Interface // Politeknik Negeri Semarang</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
