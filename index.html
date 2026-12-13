@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Azzahra Eka Oktaviana | Telecommunication Engineering &amp; HSE Aspiring Portfolio</title>
   <meta name="description" content="Personal Digital CV Azzahra Eka Oktaviana — Mahasiswi Sarjana Terapan Teknik Telekomunikasi Politeknik Negeri Semarang dengan spesialisasi jaringan komputer, fiber optik (FTTH/FTTR), IoT, dan tujuan karier HSE di Pertamina / ExxonMobil." />
-  <meta name="keywords" content="Azzahra Eka Oktaviana, Telecommunication Engineer, HSE, Fiber Optik, FTTH, CCNA, Politeknik Negeri Semarang, Digital CV" />
+  <meta name="keywords" content="Azzahra Eka Oktaviana, Telecommunication Engineering, HSE, Fiber Optik, FTTH, CCNA, Politeknik Negeri Semarang, Digital CV" />
   <meta name="author" content="Azzahra Eka Oktaviana" />
 
   <!-- Open Graph / Social Media -->
@@ -34,8 +34,8 @@
     <div class="container nav-container">
       <a href="#profile" class="nav-brand" aria-label="Beranda Azzahra Eka Oktaviana">
         <span class="status-dot" aria-hidden="true"></span>
-        <span class="brand-code">AEO</span>
-        <span class="brand-divider">//</span>
+        <span class="brand-code"></span>
+        <span class="brand-divider"></span>
         <span class="brand-name">AZZAHRA.EKA</span>
       </a>
 
@@ -58,10 +58,10 @@
           class="theme-toggle"
           id="theme-toggle"
           aria-label="Ganti tema tampilan terang atau gelap"
-          title="Ganti Light / Dark Mode"
+          title="Ganti Day / Night NOC Mode"
         >
           <i class="fa-solid fa-moon" id="theme-icon" aria-hidden="true"></i>
-          <span class="theme-label" id="theme-label">Dark Mode</span>
+          <span class="theme-label" id="theme-label">Night NOC</span>
         </button>
 
         <button
@@ -83,20 +83,15 @@
   <main id="main-content">
     <!-- 1. PROFILE / HERO SECTION -->
     <section id="profile" class="hero-section">
-      <!-- Latar Belakang Dinamis: Orb Gradien Bergerak, Grid Berdenyut & Canvas Node Interaktif -->
-      <div class="ambient-bg" aria-hidden="true">
-        <span class="ambient-orb orb-one"></span>
-        <span class="ambient-orb orb-two"></span>
-        <span class="ambient-orb orb-three"></span>
-      </div>
+      <!-- Animasi Node dan Garis Jaringan -->
       <canvas id="network-canvas" aria-hidden="true"></canvas>
-      <div class="grid-overlay" aria-hidden="true"></div>
+      <div class="noc-grid-overlay" aria-hidden="true"></div>
 
       <div class="container hero-container">
         <div class="hero-content reveal">
-          <div class="identity-badge">
+          <div class="telemetry-badge">
             <span class="pulse-ring" aria-hidden="true"></span>
-            <span>AZZAHRA EKA OKTAVIANA</span>
+            <span> POLINES TELECOMMUNICATION ENGINEERING</span>
           </div>
 
           <h1 class="hero-title">
@@ -132,23 +127,23 @@
             <div class="metric-divider" aria-hidden="true"></div>
             <div class="metric-item">
               <span class="metric-value">12</span>
-              <span class="metric-label">Kepanitiaan</span>
+              <span class="metric-label">Proyek &amp; Praktikum</span>
             </div>
             <div class="metric-divider" aria-hidden="true"></div>
             <div class="metric-item">
-              <span class="metric-value">8</span>
-              <span class="metric-label">Proyek &amp; Praktikum</span>
+              <span class="metric-value">FTTH</span>
+              <span class="metric-label">Prakerin Telkom Akses</span>
             </div>
           </div>
         </div>
 
         <div class="hero-visual reveal">
-          <div class="profile-frame">
+          <div class="noc-profile-frame">
             <div class="frame-header">
               <div class="frame-dots" aria-hidden="true">
                 <span></span><span></span><span></span>
               </div>
-              <span class="frame-subtitle">PORTFOLIO</span>
+              <span class="frame-title"></span>
             </div>
             <div class="profile-image-wrapper">
               <!-- TODO: Pastikan file di folder assets bernama foto.jpg (jika berformat PNG, ubah src menjadi assets/foto.png) -->
@@ -162,7 +157,7 @@
             </div>
             <div class="frame-footer">
               <span class="signal-pill">
-                <i class="fa-solid fa-tower-broadcast" aria-hidden="true"></i> Telecommunication Engineer
+                <i class="fa-solid fa-tower-broadcast" aria-hidden="true"></i> Telecommunication Engineering
               </span>
               <span class="signal-pill">
                 <i class="fa-solid fa-shield-halved" aria-hidden="true"></i> HSE Candidate
@@ -177,13 +172,13 @@
     <section id="about" class="section">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">01 // PROFIL DIRI</span>
+          <span class="section-tag">01 // DIAGNOSTIC PROFILE</span>
           <h2 class="section-title">About Me</h2>
           <p class="section-subtitle">Minat profesional, karakter personal, dan arah tujuan karier.</p>
         </div>
 
         <div class="about-grid">
-          <article class="profile-card reveal">
+          <article class="noc-card reveal">
             <div class="card-icon">
               <i class="fa-solid fa-compass" aria-hidden="true"></i>
             </div>
@@ -193,7 +188,7 @@
             </p>
           </article>
 
-          <article class="profile-card reveal">
+          <article class="noc-card reveal">
             <div class="card-icon">
               <i class="fa-solid fa-user-check" aria-hidden="true"></i>
             </div>
@@ -203,7 +198,7 @@
             </p>
           </article>
 
-          <article class="profile-card highlight-card reveal">
+          <article class="noc-card highlight-card reveal">
             <div class="card-icon">
               <i class="fa-solid fa-bullseye" aria-hidden="true"></i>
             </div>
@@ -220,13 +215,13 @@
     <section id="education" class="section section-alt">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">02 // PENDIDIKAN</span>
+          <span class="section-tag">02 // ACADEMIC</span>
           <h2 class="section-title">Education</h2>
           <p class="section-subtitle">Latar belakang pendidikan tinggi di bidang Teknik Telekomunikasi.</p>
         </div>
 
         <div class="education-wrapper reveal">
-          <article class="profile-card education-card">
+          <article class="noc-card education-card">
             <div class="edu-badge">
               <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
             </div>
@@ -244,10 +239,6 @@
               <p class="edu-notes">
                 <strong>Fokus Tugas Akhir:</strong> Rancang Bangun Sistem Monitoring Kursi Bus Berbasis <em>Internet of Things</em> dengan Komunikasi Data <em>Real-Time</em>.
               </p>
-              <!-- TODO: Tambahkan nilai IPK terbaru (contoh: IPK: X.XX / 4.00) jika ingin ditampilkan -->
-              <p class="todo-placeholder">
-                <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
-                <span>[Placeholder: IPK Terbaru — silakan isi jika ingin ditampilkan]</span>
               </p>
             </div>
           </article>
@@ -259,14 +250,14 @@
     <section id="skills" class="section">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">03 // KOMPETENSI</span>
+          <span class="section-tag">03 // TELEMETRY CAPABILITIES</span>
           <h2 class="section-title">Skills</h2>
           <p class="section-subtitle">Kompetensi teknis jaringan &amp; pemrograman serta kemampuan non-teknis.</p>
         </div>
 
         <div class="skills-grid">
           <!-- Kompetensi Teknis dengan Progress Bar -->
-          <div class="profile-card reveal">
+          <div class="noc-card reveal">
             <h3 class="skills-group-title">
               <i class="fa-solid fa-network-wired" aria-hidden="true"></i>
               <span>Keahlian Teknis</span>
@@ -327,7 +318,7 @@
           </div>
 
           <!-- Kompetensi Non-Teknis & Kesiapan HSE -->
-          <div class="profile-card reveal">
+          <div class="noc-card reveal">
             <h3 class="skills-group-title">
               <i class="fa-solid fa-people-group" aria-hidden="true"></i>
               <span>Keahlian Non-Teknis &amp; Operasional</span>
@@ -367,10 +358,7 @@
               </div>
             </div>
 
-            <!-- TODO: Tambahkan keahlian spesifik HSE (misal: K3 Umum, JSA, HIRADC, ISO 45001) setelah sertifikasi diperoleh -->
-            <p class="todo-placeholder">
-              <i class="fa-solid fa-helmet-safety" aria-hidden="true"></i>
-              <span>[Placeholder: Sertifikasi &amp; Kompetensi Teknis HSE (Ahli K3 Umum / K3 Migas)]</span>
+            
             </p>
           </div>
         </div>
@@ -381,7 +369,7 @@
     <section id="experience" class="section section-alt">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">04 // PENGALAMAN</span>
+          <span class="section-tag">04 // FIELD AND LEADERSHIP LOGS</span>
           <h2 class="section-title">Experience</h2>
           <p class="section-subtitle">Pengalaman praktik kerja industri, organisasi, dan kepanitiaan.</p>
         </div>
@@ -393,7 +381,7 @@
               <i class="fa-solid fa-briefcase" aria-hidden="true"></i> Magang &amp; Organisasi
             </h3>
             <div class="timeline">
-              <article class="timeline-item profile-card">
+              <article class="timeline-item noc-card">
                 <span class="timeline-dot active-dot" aria-hidden="true"></span>
                 <div class="timeline-header">
                   <h4>PT Telkom Akses — Survey Design &amp; Inventory</h4>
@@ -408,7 +396,7 @@
                 </ul>
               </article>
 
-              <article class="timeline-item profile-card">
+              <article class="timeline-item noc-card">
                 <span class="timeline-dot" aria-hidden="true"></span>
                 <div class="timeline-header">
                   <h4>Himpunan Mahasiswa Elektro Polines</h4>
@@ -418,7 +406,7 @@
                 <p class="timeline-desc">Berperan dalam pengelolaan informasi dan komunikasi himpunan mahasiswa.</p>
               </article>
 
-              <article class="timeline-item profile-card">
+              <article class="timeline-item noc-card">
                 <span class="timeline-dot" aria-hidden="true"></span>
                 <div class="timeline-header">
                   <h4>Himpunan Mahasiswa Elektro Polines</h4>
@@ -428,7 +416,7 @@
                 <p class="timeline-desc">Terlibat dalam program sosial dan pengabdian masyarakat lingkungan kampus.</p>
               </article>
 
-              <article class="timeline-item profile-card">
+              <article class="timeline-item noc-card">
                 <span class="timeline-dot" aria-hidden="true"></span>
                 <div class="timeline-header">
                   <h4>Organisasi Daerah Polines Blora</h4>
@@ -440,7 +428,7 @@
             </div>
           </div>
 
-          <!-- Kolom Kepanitiaan & Kegiatan (12 data dikelompokkan per tahun 2025 & 2024 dengan filter tahun) -->
+          <!-- Kolom Kepanitiaan & Kegiatan (Revisi: 12 data dikelompokkan per tahun 2025 & 2024 dengan filter tahun) -->
           <div class="exp-group reveal">
             <h3 class="exp-group-heading">
               <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Kepanitiaan &amp; Kegiatan
@@ -457,7 +445,7 @@
             <div class="committee-year-group" data-year-group="2025">
               <h4 class="committee-year-heading">2025</h4>
               <div class="timeline">
-                <article class="timeline-item profile-card reveal" data-year="2025">
+                <article class="timeline-item noc-card reveal" data-year="2025">
                   <span class="timeline-dot active-dot" aria-hidden="true"></span>
                   <div class="timeline-header">
                     <h4>Program Kunjungan Eksternal HME POLINES &amp; HMVE UNY</h4>
@@ -467,7 +455,7 @@
                   <p class="timeline-desc">Mengoordinasikan jalannya program kunjungan eksternal antarhimpunan mahasiswa.</p>
                 </article>
 
-                <article class="timeline-item profile-card reveal" data-year="2025">
+                <article class="timeline-item noc-card reveal" data-year="2025">
                   <span class="timeline-dot" aria-hidden="true"></span>
                   <div class="timeline-header">
                     <h4>Electro Fight for Transformation 2025</h4>
@@ -477,7 +465,7 @@
                   <p class="timeline-desc">Mengoordinasikan publikasi media sosial, dekorasi acara, dan dokumentasi kegiatan. Mendapat Sertifikat Apresiasi sebagai Koordinator PDD.</p>
                 </article>
 
-                <article class="timeline-item profile-card reveal" data-year="2025">
+                <article class="timeline-item noc-card reveal" data-year="2025">
                   <span class="timeline-dot" aria-hidden="true"></span>
                   <div class="timeline-header">
                     <h4>Diklat dan Sertijab Himpunan Mahasiswa Elektro 2025</h4>
@@ -487,23 +475,12 @@
                   <p class="timeline-desc">Terlibat sebagai panitia pelaksanaan Diklat dan Serah Terima Jabatan (Sertijab) Himpunan Mahasiswa Elektro.</p>
                 </article>
 
-                <article class="timeline-item profile-card reveal" data-year="2025">
-                  <span class="timeline-dot" aria-hidden="true"></span>
-                  <div class="timeline-header">
-                    <h4>Effection 2025</h4>
-                    <span class="period-badge">2025</span>
-                  </div>
-                  <p class="timeline-role">Committee Member — HME Polines</p>
-                  <p class="timeline-desc">Terlibat sebagai panitia pelaksanaan Effection 2025.</p>
-                </article>
-              </div>
-            </div>
 
             <!-- Kelompok Tahun 2024 -->
             <div class="committee-year-group" data-year-group="2024">
               <h4 class="committee-year-heading">2024</h4>
               <div class="timeline">
-                <article class="timeline-item profile-card reveal" data-year="2024">
+                <article class="timeline-item noc-card reveal" data-year="2024">
                   <span class="timeline-dot" aria-hidden="true"></span>
                   <div class="timeline-header">
                     <h4>Elektro Expo 2024</h4>
@@ -513,7 +490,7 @@
                   <p class="timeline-desc">Berpartisipasi sebagai volunteer pada Elektro Expo 2024, acara untuk mahasiswa Teknik Elektro Politeknik Negeri Semarang pada 3 September 2024.</p>
                 </article>
 
-                <article class="timeline-item profile-card reveal" data-year="2024">
+                <article class="timeline-item noc-card reveal" data-year="2024">
                   <span class="timeline-dot" aria-hidden="true"></span>
                   <div class="timeline-header">
                     <h4>Latihan Manajemen Organisasi Mahasiswa Teknik Elektro (LMOM) 2024</h4>
@@ -523,7 +500,7 @@
                   <p class="timeline-desc">Bertugas sebagai moderator pada pelatihan manajemen organisasi mahasiswa Teknik Elektro.</p>
                 </article>
 
-                <article class="timeline-item profile-card reveal" data-year="2024">
+                <article class="timeline-item noc-card reveal" data-year="2024">
                   <span class="timeline-dot" aria-hidden="true"></span>
                   <div class="timeline-header">
                     <h4>Program Kunjungan Eksternal HME POLINES &amp; HIMPROTE UNNES</h4>
@@ -533,7 +510,7 @@
                   <p class="timeline-desc">Bertugas sebagai event staff pada program kunjungan eksternal antara HME Polines dan HIMPROTE UNNES.</p>
                 </article>
 
-                <article class="timeline-item profile-card reveal" data-year="2024">
+                <article class="timeline-item noc-card reveal" data-year="2024">
                   <span class="timeline-dot" aria-hidden="true"></span>
                   <div class="timeline-header">
                     <h4>FKBSE 2024</h4>
@@ -543,7 +520,7 @@
                   <p class="timeline-desc">Bertugas sebagai koordinator acara pada kepanitiaan FKBSE 2024.</p>
                 </article>
 
-                <article class="timeline-item profile-card reveal" data-year="2024">
+                <article class="timeline-item noc-card reveal" data-year="2024">
                   <span class="timeline-dot" aria-hidden="true"></span>
                   <div class="timeline-header">
                     <h4>Electro Cup 2024</h4>
@@ -553,7 +530,7 @@
                   <p class="timeline-desc">Terlibat sebagai panitia pelaksanaan Electro Cup 2024.</p>
                 </article>
 
-                <article class="timeline-item profile-card reveal" data-year="2024">
+                <article class="timeline-item noc-card reveal" data-year="2024">
                   <span class="timeline-dot" aria-hidden="true"></span>
                   <div class="timeline-header">
                     <h4>Temu Akademik Teknik Elektro 2024</h4>
@@ -563,7 +540,7 @@
                   <p class="timeline-desc">Terlibat sebagai panitia pelaksanaan Temu Akademik Teknik Elektro.</p>
                 </article>
 
-                <article class="timeline-item profile-card reveal" data-year="2024">
+                <article class="timeline-item noc-card reveal" data-year="2024">
                   <span class="timeline-dot" aria-hidden="true"></span>
                   <div class="timeline-header">
                     <h4>Warna Jurusan Elektro 2024</h4>
@@ -573,7 +550,7 @@
                   <p class="timeline-desc">Terlibat sebagai panitia pelaksanaan Warna Jurusan Elektro.</p>
                 </article>
 
-                <article class="timeline-item profile-card reveal" data-year="2024">
+                <article class="timeline-item noc-card reveal" data-year="2024">
                   <span class="timeline-dot" aria-hidden="true"></span>
                   <div class="timeline-header">
                     <h4>Wisuda Jurusan Elektro 2024</h4>
@@ -589,11 +566,11 @@
       </div>
     </section>
 
-    <!-- 6. PROJECTS SECTION (8 PROYEK DENGAN FILTER KATEGORI & CHIP PER TOOL, TANPA BARIS HASIL) -->
+    <!-- 6. PROJECTS SECTION (REVISI: 8 PROYEK DENGAN FILTER KATEGORI & CHIP PER TOOL, TANPA BARIS HASIL) -->
     <section id="projects" class="section">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">05 // PROYEK &amp; PRAKTIKUM</span>
+          <span class="section-tag">05 // ENGINEERING DEPLOYMENTS</span>
           <h2 class="section-title">Projects &amp; Praktikum</h2>
           <p class="section-subtitle">Rekam jejak proyek jaringan fiber optik, antena, jaringan komputer, web, dan IoT.</p>
         </div>
@@ -611,7 +588,7 @@
 
         <div class="projects-grid" id="projects-grid">
           <!-- Proyek 1 -->
-          <article class="project-card profile-card reveal" data-category="Jaringan Fiber Optik">
+          <article class="project-card noc-card reveal" data-category="Jaringan Fiber Optik">
             <div class="project-top">
               <span class="project-category">Jaringan Fiber Optik</span>
             </div>
@@ -628,7 +605,7 @@
           </article>
 
           <!-- Proyek 2 -->
-          <article class="project-card profile-card reveal" data-category="Antena dan Propagasi">
+          <article class="project-card noc-card reveal" data-category="Antena dan Propagasi">
             <div class="project-top">
               <span class="project-category">Antena dan Propagasi</span>
             </div>
@@ -642,7 +619,7 @@
           </article>
 
           <!-- Proyek 3 -->
-          <article class="project-card profile-card reveal" data-category="Jaringan Komputer">
+          <article class="project-card noc-card reveal" data-category="Jaringan Komputer">
             <div class="project-top">
               <span class="project-category">Jaringan Komputer</span>
             </div>
@@ -656,7 +633,7 @@
           </article>
 
           <!-- Proyek 4 -->
-          <article class="project-card profile-card reveal" data-category="Web Development">
+          <article class="project-card noc-card reveal" data-category="Web Development">
             <div class="project-top">
               <span class="project-category">Web Development</span>
             </div>
@@ -676,7 +653,7 @@
           </article>
 
           <!-- Proyek 5 -->
-          <article class="project-card profile-card reveal" data-category="IoT dan Embedded System">
+          <article class="project-card noc-card reveal" data-category="IoT dan Embedded System">
             <div class="project-top">
               <span class="project-category">IoT dan Embedded System</span>
             </div>
@@ -695,7 +672,7 @@
           </article>
 
           <!-- Proyek 6 -->
-          <article class="project-card profile-card reveal" data-category="IoT dan Embedded System">
+          <article class="project-card noc-card reveal" data-category="IoT dan Embedded System">
             <div class="project-top">
               <span class="project-category">IoT dan Embedded System</span>
             </div>
@@ -713,7 +690,7 @@
           </article>
 
           <!-- Proyek 7 -->
-          <article class="project-card profile-card reveal" data-category="Sistem Digital dan Mikrokontroler">
+          <article class="project-card noc-card reveal" data-category="Sistem Digital dan Mikrokontroler">
             <div class="project-top">
               <span class="project-category">Sistem Digital dan Mikrokontroler</span>
             </div>
@@ -727,7 +704,7 @@
           </article>
 
           <!-- Proyek 8 -->
-          <article class="project-card profile-card reveal" data-category="Sistem Digital dan Mikrokontroler">
+          <article class="project-card noc-card reveal" data-category="Sistem Digital dan Mikrokontroler">
             <div class="project-top">
               <span class="project-category">Sistem Digital dan Mikrokontroler</span>
             </div>
@@ -747,13 +724,13 @@
     <section id="certificates" class="section section-alt">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">06 // SERTIFIKASI</span>
+          <span class="section-tag">06 // VERIFIED CREDENTIALS</span>
           <h2 class="section-title">Certificates &amp; Training</h2>
           <p class="section-subtitle">Sertifikasi jaringan Cisco CCNA, sistem operasi, dan pelatihan organisasi.</p>
         </div>
 
         <div class="certificates-grid">
-          <article class="cert-card profile-card reveal">
+          <article class="cert-card noc-card reveal">
             <div class="cert-badge">
               <i class="fa-solid fa-certificate" aria-hidden="true"></i>
               <span>2026</span>
@@ -762,7 +739,7 @@
             <p class="cert-issuer">Cisco Networking Academy</p>
           </article>
 
-          <article class="cert-card profile-card reveal">
+          <article class="cert-card noc-card reveal">
             <div class="cert-badge">
               <i class="fa-solid fa-certificate" aria-hidden="true"></i>
               <span>2025</span>
@@ -771,7 +748,7 @@
             <p class="cert-issuer">Cisco Networking Academy</p>
           </article>
 
-          <article class="cert-card profile-card reveal">
+          <article class="cert-card noc-card reveal">
             <div class="cert-badge">
               <i class="fa-solid fa-certificate" aria-hidden="true"></i>
               <span>2025</span>
@@ -780,7 +757,7 @@
             <p class="cert-issuer">Cisco Networking Academy</p>
           </article>
 
-          <article class="cert-card profile-card reveal">
+          <article class="cert-card noc-card reveal">
             <div class="cert-badge">
               <i class="fa-brands fa-linux" aria-hidden="true"></i>
               <span>2025</span>
@@ -789,7 +766,7 @@
             <p class="cert-issuer">Cisco Networking Academy</p>
           </article>
 
-          <article class="cert-card profile-card reveal">
+          <article class="cert-card noc-card reveal">
             <div class="cert-badge">
               <i class="fa-solid fa-award" aria-hidden="true"></i>
               <span>2025</span>
@@ -798,7 +775,7 @@
             <p class="cert-issuer">Electro Fight for Transformation 2025</p>
           </article>
 
-          <article class="cert-card profile-card reveal">
+          <article class="cert-card noc-card reveal">
             <div class="cert-badge">
               <i class="fa-solid fa-desktop" aria-hidden="true"></i>
               <span>2024</span>
@@ -807,7 +784,7 @@
             <p class="cert-issuer">Cisco Networking Academy</p>
           </article>
 
-          <article class="cert-card profile-card reveal">
+          <article class="cert-card noc-card reveal">
             <div class="cert-badge">
               <i class="fa-solid fa-users-gear" aria-hidden="true"></i>
               <span>2023</span>
@@ -823,13 +800,13 @@
     <section id="contact" class="section">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">07 // KONTAK</span>
+          <span class="section-tag">07 // ESTABLISH CONNECTION</span>
           <h2 class="section-title">Contact</h2>
-          <p class="section-subtitle">Terbuka untuk peluang karier Telecom Engineer, Network Operations, maupun HSE.</p>
+          <p class="section-subtitle">Terbuka untuk peluang karier Telecommunication Engineering, Network Operations, maupun HSE.</p>
         </div>
 
         <div class="contact-wrapper">
-          <div class="contact-info profile-card reveal">
+          <div class="contact-info noc-card reveal">
             <h3>Saluran Komunikasi Profesional</h3>
             <p>
               Silakan hubungi saya melalui email atau jejaring profesional berikut untuk diskusi peluang kerja, magang lanjutan, maupun kolaborasi proyek.
@@ -862,7 +839,7 @@
             </div>
           </div>
 
-          <form class="contact-form profile-card reveal" id="mailto-form">
+          <form class="contact-form noc-card reveal" id="mailto-form">
             <h3>Kirim Pesan Langsung (via Email App)</h3>
             <div class="form-group">
               <label for="sender-name">Nama / Perusahaan</label>
@@ -894,7 +871,7 @@
       <p>&copy; <span id="current-year">2026</span> <strong>Azzahra Eka Oktaviana</strong>. All rights reserved.</p>
       <p class="footer-status">
         <span class="status-dot" aria-hidden="true"></span>
-        <span>Azzahra Eka Oktaviana // Politeknik Negeri Semarang</span>
+        <span> Digital CV // AzzahraEkaOktaviana </span>
       </p>
     </div>
   </footer>

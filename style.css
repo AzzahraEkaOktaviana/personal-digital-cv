@@ -1,8 +1,8 @@
 /* ==========================================================================
-   VARIABEL TEMA: LIGHT MODE (DEFAULT) & DARK MODE
+   VARIABEL TEMA: DAY NOC MODE (DEFAULT) & NIGHT NOC MODE
    ========================================================================== */
 :root {
-  /* Light Mode - Kontras tinggi untuk keterbacaan & aksesibilitas */
+  /* Day Mode (Light NOC) - Kontras tinggi untuk keterbacaan & aksesibilitas */
   --bg-primary: #f4f7fb;
   --bg-secondary: #eaeff7;
   --bg-surface: #ffffff;
@@ -12,16 +12,13 @@
   --text-muted: #475569;
   --border-color: #cbd5e1;
 
-  /* Aksen Pink Neon & Pendukung */
+  /* Aksen Pink Neon yang disesuaikan agar tetap terbaca tajam di Day Mode */
   --neon-pink: #e11d74;
   --neon-pink-bright: #ff2a85;
   --neon-pink-soft: rgba(225, 29, 116, 0.1);
   --neon-pink-glow: rgba(255, 42, 133, 0.28);
-  --orb-pink: rgba(255, 42, 133, 0.16);
-  --orb-violet: rgba(139, 92, 246, 0.14);
-  --orb-sky: rgba(56, 189, 248, 0.14);
 
-  /* Warna Pendukung & Efek Latar */
+  /* Warna Pendukung Telemetri */
   --status-online: #059669;
   --grid-line: rgba(15, 23, 42, 0.045);
   --shadow-card: 0 10px 30px -10px rgba(15, 23, 42, 0.08);
@@ -37,7 +34,7 @@
 }
 
 [data-theme="dark"] {
-  /* Dark Mode */
+  /* Night Mode (Dark NOC) */
   --bg-primary: #090d16;
   --bg-secondary: #0e1422;
   --bg-surface: #131b2e;
@@ -51,12 +48,9 @@
   --neon-pink-bright: #ff5ca1;
   --neon-pink-soft: rgba(255, 42, 133, 0.14);
   --neon-pink-glow: rgba(255, 42, 133, 0.42);
-  --orb-pink: rgba(255, 42, 133, 0.22);
-  --orb-violet: rgba(139, 92, 246, 0.2);
-  --orb-sky: rgba(56, 189, 248, 0.14);
 
   --status-online: #10b981;
-  --grid-line: rgba(255, 42, 133, 0.065);
+  --grid-line: rgba(255, 42, 133, 0.06);
   --shadow-card: 0 12px 32px -12px rgba(0, 0, 0, 0.55);
   --shadow-hover: 0 18px 40px -10px rgba(255, 42, 133, 0.28);
 }
@@ -264,7 +258,7 @@ ul {
 }
 
 /* ==========================================================================
-   HERO SECTION & BACKGROUND DINAMIS BERGERAK
+   HERO SECTION (NETWORK OPERATIONS CENTER + CANVAS NODE ANIMATION)
    ========================================================================== */
 .hero-section {
   position: relative;
@@ -275,102 +269,36 @@ ul {
   overflow: hidden;
 }
 
-.ambient-bg {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  overflow: hidden;
-  pointer-events: none;
-}
-
-.ambient-orb {
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(72px);
-  will-change: transform;
-}
-
-.orb-one {
-  width: 420px;
-  height: 420px;
-  top: -90px;
-  right: -80px;
-  background: radial-gradient(circle, var(--orb-pink) 0%, transparent 70%);
-  animation: driftOrbOne 14s ease-in-out infinite alternate;
-}
-
-.orb-two {
-  width: 380px;
-  height: 380px;
-  bottom: -110px;
-  left: -90px;
-  background: radial-gradient(circle, var(--orb-violet) 0%, transparent 70%);
-  animation: driftOrbTwo 18s ease-in-out infinite alternate;
-}
-
-.orb-three {
-  width: 300px;
-  height: 300px;
-  top: 32%;
-  left: 42%;
-  background: radial-gradient(circle, var(--orb-sky) 0%, transparent 70%);
-  animation: driftOrbThree 12s ease-in-out infinite alternate;
-}
-
-@keyframes driftOrbOne {
-  0% { transform: translate(0, 0) scale(1); }
-  50% { transform: translate(-55px, 45px) scale(1.12); }
-  100% { transform: translate(-20px, -30px) scale(0.95); }
-}
-
-@keyframes driftOrbTwo {
-  0% { transform: translate(0, 0) scale(1); }
-  50% { transform: translate(65px, -40px) scale(1.15); }
-  100% { transform: translate(30px, 25px) scale(0.92); }
-}
-
-@keyframes driftOrbThree {
-  0% { transform: translate(0, 0) scale(0.95); }
-  50% { transform: translate(40px, 35px) scale(1.1); }
-  100% { transform: translate(-35px, -25px) scale(1); }
-}
-
 #network-canvas {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  z-index: 1;
+  z-index: 0;
   pointer-events: none;
 }
 
-.grid-overlay {
+.noc-grid-overlay {
   position: absolute;
   inset: 0;
   background-image:
     linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
     linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
   background-size: 44px 44px;
-  z-index: 1;
+  z-index: 0;
   pointer-events: none;
-  animation: pulseGrid 8s ease-in-out infinite alternate;
-}
-
-@keyframes pulseGrid {
-  0% { opacity: 0.72; transform: scale(1); }
-  100% { opacity: 1; transform: scale(1.02); }
 }
 
 .hero-container {
   position: relative;
-  z-index: 2;
+  z-index: 1;
   display: grid;
   grid-template-columns: 1.25fr 0.85fr;
   align-items: center;
   gap: 48px;
 }
 
-.identity-badge {
+.telemetry-badge {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -379,10 +307,9 @@ ul {
   background: var(--bg-surface);
   border: 1px solid var(--border-color);
   font-family: var(--font-mono);
-  font-size: 0.76rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  color: var(--neon-pink);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
   margin-bottom: 20px;
   box-shadow: var(--shadow-card);
 }
@@ -524,8 +451,8 @@ ul {
   background: var(--border-color);
 }
 
-/* Bingkai Foto Profil */
-.profile-frame {
+/* NOC Frame untuk Foto Profil */
+.noc-profile-frame {
   background: var(--bg-surface);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-lg);
@@ -534,7 +461,7 @@ ul {
   position: relative;
 }
 
-.profile-frame::before {
+.noc-profile-frame::before {
   content: "";
   position: absolute;
   top: 0;
@@ -608,10 +535,9 @@ ul {
 }
 
 /* ==========================================================================
-   GENERAL SECTIONS & CARDS
+   GENERAL SECTIONS & NOC CARDS
    ========================================================================== */
 .section {
-  position: relative;
   padding: 84px 0;
 }
 
@@ -647,7 +573,7 @@ ul {
   font-size: 1rem;
 }
 
-.profile-card {
+.noc-card {
   background: var(--bg-surface);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-md);
@@ -656,7 +582,7 @@ ul {
   transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
 }
 
-.profile-card:hover {
+.noc-card:hover {
   transform: translateY(-4px);
   border-color: var(--neon-pink);
   box-shadow: var(--shadow-hover);
@@ -1351,7 +1277,7 @@ ul {
     flex-direction: column;
   }
 
-  .profile-card {
+  .noc-card {
     padding: 20px;
   }
 
@@ -1377,10 +1303,6 @@ ul {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-  .ambient-orb,
-  .grid-overlay {
-    animation: none;
   }
   .reveal {
     opacity: 1;
